@@ -2,7 +2,7 @@
 
 Sistema de gerenciamento para uma loja de folheados desenvolvido em **TypeScript**. O projeto simula as operações básicas de um e-commerce (CRUD), permitindo o controle de produtos como brincos e colares.
 
-[cite_start]Este projeto foi desenvolvido **Performance Goal ** para o Bloco 01 da Generation Brasil
+Este projeto foi desenvolvido Performance Goal  para o Bloco 01 da Generation Brasil
 
 ## 🚀 Funcionalidades
 
