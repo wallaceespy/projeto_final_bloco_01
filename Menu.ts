@@ -1,13 +1,13 @@
-import { ProdutoController } from './src/controller/ProdutoController';
+import { ProdutoController } from './src/controller/Controller';
 import { Brinco } from './src/model/Brinco';
 import { Colar } from './src/model/Colar';
 import { Colors } from './src/util/Colors';
 import { Input } from "./src/util/Input";
 
-// Cria um Objeto Global da Classe ProdutoController
+//  Objeto Global da Classe ProdutoController
 const produtos = new ProdutoController();
 
-// Cria um array contendo os tipos de produtos (Folheados)
+// array contendo os tipos de produtos (Folheados)
 const tipoProdutos = ["Brinco", "Colar"];
 
 export function main() {
@@ -22,7 +22,7 @@ export function main() {
         console.log(Colors.bg.black, Colors.fg.yellow, 
                     "*****************************************************");
         console.log("                                                     ");
-        console.log("                BRILHO ETERNO FOLHEADOS              ");
+        console.log("                  LUMINA FOLHEADOS                   ");
         console.log("                                                     ");
         console.log("*****************************************************");
         console.log("                                                     ");
@@ -168,11 +168,13 @@ function deletarProduto(): void {
 }
 
 function sobre(): void {
-    console.log("\n*****************************************************");
-    console.log("Projeto Desenvolvido por: ");
-    console.log("Seu Nome - seuemail@exemplo.com");
-    console.log("github.com/seuusuario");
-    console.log("*****************************************************");
+    console.log("\n****************************************************************");
+    console.log("Projeto Desenvolvido por:Wallace Espce ");
+    console.log("Gmail - wallace17.esp@gmail.com");
+    console.log("GITHUB - https://github.com/wallaceespy");
+    console.log("Portifolio - https://portfolio-we-dev.vercel.app/ ");
+    console.log("Linkedin: https://www.linkedin.com/in/wallace-espece-26abb1273/")
+    console.log("******************************************************************");
 }
 
 function keyPress(): void {
@@ -181,8 +183,8 @@ function keyPress(): void {
 }
 
 function criarProdutosTeste(): void {
-    produtos.cadastrar(new Brinco(produtos.gerarId(), "Brinco Argola Ouro", 1, 45.90, "Tarraxa"));
-    produtos.cadastrar(new Colar(produtos.gerarId(), "Colar Veneziana Prata", 2, 89.00, 45));
+    produtos.cadastrar(new Brinco(produtos.gerarId(), "Brinco Argola Ouro", 1, 159.90, "Tarraxa"));
+    produtos.cadastrar(new Colar(produtos.gerarId(), "Colar Trevo Prata", 2, 89.00, 45));
 }
 
 main();
